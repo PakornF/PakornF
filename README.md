@@ -5,6 +5,7 @@ Software and Knowledge Engineering student at **Kasetsart University**, Bangkok 
 - 🤖 **Now:** Vision sub-team trainee at RobotCitizens Research Laboratory, working on image processing with OpenCV for robot perception
 - 🇯🇵 **Next:** Research intern at NAIST, Japan (Jun – Aug 2027), researching privacy-aware activity recognition from household audio
 - 📫 **Contact:** [pfudul@gmail.com](mailto:pfudul@gmail.com)
+- 🌐 **Portfolio:** [pakornf.github.io](https://pakornf.github.io)
 
 ## Projects
 
